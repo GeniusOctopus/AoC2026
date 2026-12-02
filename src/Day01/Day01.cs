@@ -1,6 +1,6 @@
 namespace AoC2026.Day01;
 
-internal class Day01
+internal static class Day01
 {
     internal static void Solve()
     {
